@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head >
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>محمد حسين النجار — ممرض محترف</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>👨‍⚕️</text></svg>">
+
+  <meta name="description" content="محمد حسين النجار ممرض محترف متخصص في رعاية المرضى والرعاية الصحية المنزلية في مصر" />
+  <meta name="keywords" content="ممرض محترف, رعاية منزلية, تمريض, مصر, محمد حسين النجار" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════ LOADER ═══════════ -->
+  <div id="loader" class="loader">
+    <div class="loader-content">
+      <div class="loader-cross">
+        <span></span><span></span>
+      </div>
+      <div class="loader-bar-wrap">
+        <div class="loader-bar" id="loaderBar"></div>
+      </div>
+      <p class="loader-name">محمد حسين النجار</p>
+    </div>
+  </div>
+
+  <!-- ═══════════ NAVBAR ═══════════ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-brand">
+        <div class="brand-icon"><i class="fas fa-stethoscope"></i></div>
+        <div class="brand-text">
+          <span class="brand-name">م. النجار</span>
+          <span class="brand-title">ممرض محترف</span>
+        </div>
+      </a>
+
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#hero" class="nav-link active">الرئيسية</a></li>
+        <li><a href="#services" class="nav-link">الخدمات</a></li>
+        <li><a href="#cv" class="nav-link">السيرة الذاتية</a></li>
+        <li><a href="#contact" class="nav-link">تواصل معنا</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="تبديل الثيم">
+          <i class="fas fa-sun" id="themeIcon"></i>
+        </button>
+        <button class="btn-book-nav" onclick="openBooking('')">احجز الآن</button>
+        <button class="burger" id="burger" aria-label="القائمة">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ═══════════ MOBILE MENU ═══════════ -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#hero" onclick="closeMobile()">الرئيسية</a></li>
+      <li><a href="#services" onclick="closeMobile()">الخدمات</a></li>
+      <li><a href="#cv" onclick="closeMobile()">السيرة الذاتية</a></li>
+      <li><a href="#contact" onclick="closeMobile()">تواصل معنا</a></li>
+      <li><button onclick="openBooking('');closeMobile();" class="mobile-book-btn">احجز الآن</button></li>
+    </ul>
+  </div>
+
+  <!-- ═══════════ HERO ═══════════ -->
+  <section id="hero" class="hero">
+    <div class="hero-bg">
+      <div class="hero-orb orb-1"></div>
+      <div class="hero-orb orb-2"></div>
+      <div class="hero-grid"></div>
+    </div>
+
+    <div class="hero-inner">
+      <div class="hero-content">
+        <div class="hero-badge reveal-up">
+          <i class="fas fa-shield-halved"></i>
+          <span>رعاية صحية منزلية موثوقة</span>
+        </div>
+
+        <h1 class="hero-name reveal-up" data-delay="100">
+          <span class="name-line">محمد حسين</span>
+          <span class="name-line accent">النجار</span>
+        </h1>
+
+        <div class="hero-title-row reveal-up" data-delay="200">
+          <div class="title-line"></div>
+          <span class="hero-profession">ممرض محترف معتمد</span>
+          <div class="title-line"></div>
+        </div>
+
+        <p class="hero-desc reveal-up" data-delay="300">
+          أكثر من ٥ سنوات من الخبرة في تقديم رعاية طبية متميزة داخل المنازل.
+          متخصص في متابعة الحالات المزمنة ورعاية كبار السن بأعلى معايير الجودة الطبية.
+        </p>
+
+        <div class="hero-cta reveal-up" data-delay="400">
+          <button class="btn-primary" onclick="openBooking('')">
+            <span>احجز الآن</span>
+            <i class="fas fa-arrow-left"></i>
+          </button>
+          <a href="tel:+201274789911" class="btn-ghost" dir="ltr">
+            <i class="fas fa-phone-alt"></i>
+            <span>+20 12 74789911</span>
+          </a>
+        </div>
+
+        <div class="hero-stats reveal-up" data-delay="500">
+          <div class="stat">
+            <strong data-count="500">0</strong><span>+</span>
+            <p>مريض</p>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <strong data-count="5">0</strong><span>+</span>
+            <p>سنوات خبرة</p>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <strong data-count="100">0</strong><span>%</span>
+            <p>رضا العملاء</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal-left" data-delay="200">
+        <div class="visual-card">
+          <div class="visual-photo">
+            <img src="pers.jpeg" alt="محمد حسين النجار — ممرض محترف" />
+          </div>
+          <div class="visual-chip chip-top">
+            <i class="fas fa-circle-check"></i>
+            <span>معتمد رسمياً</span>
+          </div>
+          <div class="visual-chip chip-bottom">
+            <i class="fas fa-clock"></i>
+            <span>متاح ٢٤ ساعة</span>
+          </div>
+          <div class="visual-ring r1"></div>
+          <div class="visual-ring r2"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-scroll-hint">
+      <div class="scroll-mouse">
+        <div class="scroll-wheel"></div>
+      </div>
+      <span>مرر للأسفل</span>
+    </div>
+  </section>
+
+  <!-- ═══════════ SERVICES ═══════════ -->
+  <section id="services" class="services">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-eyebrow"><i class="fas fa-briefcase-medical"></i> خدماتي</span>
+        <h2 class="section-title">الخدمات التمريضية</h2>
+        <p class="section-sub">خدمات طبية احترافية مقدمة في راحة منزلك بأعلى معايير الجودة والسلامة</p>
+      </div>
+
+      <div class="services-grid">
+
+        <div class="service-card reveal-up" data-delay="0">
+          <div class="sc-img">
+            <img src="hokan.webp" alt="رعاية منزلية للمرضى" />
+          </div>
+          <div class="sc-body">
+            <div class="sc-price">٤٥٠ جنيه</div>
+            <h3>رعاية منزلية للمرضى</h3>
+            <p>متابعة شاملة للمريض في المنزل تشمل قياس العلامات الحيوية وتنفيذ الخطة العلاجية الكاملة.</p>
+            <button class="btn-book-service" onclick="openBooking('رعاية منزلية للمرضى')">
+              <i class="fas fa-calendar-plus"></i> احجز الآن
+            </button>
+          </div>
+        </div>
+
+        <div class="service-card reveal-up" data-delay="80">
+          <div class="sc-img">
+            <img src="doctor-phone-notebook-500x333.jpeg" alt="متابعة الحالات المزمنة" />
+          </div>
+          <div class="sc-body">
+            <div class="sc-price">٣٠٠ جنيه</div>
+            <h3>متابعة الحالات المزمنة</h3>
+            <p>رعاية دورية لمرضى السكري والضغط وأمراض القلب مع تقارير صحية منتظمة.</p>
+            <button class="btn-book-service" onclick="openBooking('متابعة الحالات المزمنة')">
+              <i class="fas fa-calendar-plus"></i> احجز الآن
+            </button>
+          </div>
+        </div>
+
+        <div class="service-card reveal-up" data-delay="160">
+          <div class="sc-img">
+            <img src="Diabetes-M-Blood-Pressure-How-to-1200x600.jpg" alt="قياس ضغط وسكر" />
+          </div>
+          <div class="sc-body">
+            <div class="sc-price">٣٠٠ جنيه</div>
+            <h3>قياس ضغط وسكر</h3>
+            <p>قياس دقيق لضغط الدم ومستوى السكر مع توثيق القراءات وتقديم التوصيات الطبية.</p>
+            <button class="btn-book-service" onclick="openBooking('قياس ضغط وسكر')">
+              <i class="fas fa-calendar-plus"></i> احجز الآن
+            </button>
+          </div>
+        </div>
+
+        <div class="service-card reveal-up" data-delay="240">
+          <div class="sc-img">
+            <img src="أسباب-تركيب-محاليل-في-المنزل.jpg.webp" alt="حقن وتركيب محاليل" />
+          </div>
+          <div class="sc-body">
+            <div class="sc-price">٣٠٠ جنيه</div>
+            <h3>حقن وتركيب محاليل</h3>
+            <p>إعطاء الحقن العضلية والوريدية وتركيب المحاليل الطبية بدقة واحترافية تامة.</p>
+            <button class="btn-book-service" onclick="openBooking('حقن وتركيب محاليل')">
+              <i class="fas fa-calendar-plus"></i> احجز الآن
+            </button>
+          </div>
+        </div>
+
+        <div class="service-card reveal-up" data-delay="320">
+          <div class="sc-img">
+            <img src="ddbd40d5804b4ff5133c32c6bcfd0e9e2fab97c8-2119x1415.webp" alt="رعاية كبار السن" />
+          </div>
+          <div class="sc-body">
+            <div class="sc-price">٤٥٠ جنيه</div>
+            <h3>رعاية كبار السن</h3>
+            <p>خدمات متكاملة لرعاية المسنين تشمل المتابعة الصحية والمساندة اليومية والعناية الشخصية.</p>
+            <button class="btn-book-service" onclick="openBooking('رعاية كبار السن')">
+              <i class="fas fa-calendar-plus"></i> احجز الآن
+            </button>
+          </div>
+        </div>
+
+       
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ CV ═══════════ -->
+  <section id="cv" class="cv">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-eyebrow"><i class="fas fa-file-medical"></i> السيرة الذاتية</span>
+        <h2 class="section-title">الخبرة المهنية</h2>
+        <p class="section-sub">مسيرة مهنية متميزة في مجال التمريض والرعاية الصحية</p>
+      </div>
+
+      <div class="cv-layout">
+        <!-- Summary + Skills -->
+        <div class="cv-left">
+          <div class="cv-card reveal-up">
+            <div class="cv-card-icon"><i class="fas fa-user-tie"></i></div>
+            <h3>الملخص المهني</h3>
+            <p>ممرض محترف بخبرة تمتد لأكثر من ٥ سنوات في تقديم الرعاية الصحية المتكاملة. تخصصت في الرعاية المنزلية ومتابعة المرضى المزمنين وإجراء العمليات التمريضية بأعلى دقة ممكنة. أؤمن أن الرعاية الصحية ليست مجرد مهنة بل رسالة إنسانية.</p>
+          </div>
+
+          <div class="cv-card reveal-up" data-delay="100">
+            <div class="cv-card-icon"><i class="fas fa-star"></i></div>
+            <h3>المهارات الأساسية</h3>
+            <div class="skills-list">
+              <div class="skill-item">
+                <div class="skill-header">
+                  <span>رعاية المرضى</span><span>95%</span>
+                </div>
+                <div class="skill-bar"><div class="skill-fill" data-w="95"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-header">
+                  <span>قياس الضغط والسكر</span><span>98%</span>
+                </div>
+                <div class="skill-bar"><div class="skill-fill" data-w="98"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-header">
+                  <span>إعطاء الحقن</span><span>97%</span>
+                </div>
+                <div class="skill-bar"><div class="skill-fill" data-w="97"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-header">
+                  <span>رعاية كبار السن</span><span>92%</span>
+                </div>
+                <div class="skill-bar"><div class="skill-fill" data-w="92"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-header">
+                  <span>متابعة الحالات الحرجة</span><span>90%</span>
+                </div>
+                <div class="skill-bar"><div class="skill-fill" data-w="90"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="cv-card reveal-up" data-delay="200">
+            <div class="cv-card-icon"><i class="fas fa-graduation-cap"></i></div>
+            <h3>التعليم والشهادات</h3>
+            <div class="edu-list">
+              <div class="edu-item">
+                <div class="edu-dot"></div>
+                <div>
+                  <strong>بكالوريوس التمريض (قريباً)</strong>
+                  <span>كلية التمريض · 2023</span>
+                </div>
+              </div>
+              <div class="edu-item">
+                <div class="edu-dot"></div>
+                <div>
+                  <strong>خبرة واسعة فى الإسعافات الأولية</strong>
+     
+                </div>
+              </div>
+              <div class="edu-item">
+                <div class="edu-dot"></div>
+                <div>
+                  <strong>دعم الحياة الأساسي BLS</strong>
+       
+                </div>
+              </div>
+              <div class="edu-item">
+                <div class="edu-dot"></div>
+                <div>
+                  <strong>رعاية كبار السن المتقدمة</strong>
+                  <span>وزارة الصحة · ٢٠٢٦</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Timeline -->
+        <div class="cv-right">
+          <div class="cv-card reveal-up" data-delay="150">
+            <div class="cv-card-icon"><i class="fas fa-timeline"></i></div>
+            <h3>مسيرة العمل</h3>
+            <div class="timeline">
+
+              <div class="tl-item">
+                <div class="tl-marker active"></div>
+                <div class="tl-body">
+                  <div class="tl-date">٢٠٢٦ — الآن</div>
+                  <h4>ممرض رعاية منزلية مستقل</h4>
+                  <p>تقديم خدمات تمريضية متكاملة للمرضى في منازلهم، متابعة الحالات المزمنة، إعطاء الحقن والمحاليل.</p>
+                  <div class="tl-tags">
+                    <span>رعاية منزلية</span>
+                    <span>متابعة مزمنة</span>
+                    <span>طوارئ</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="tl-item">
+                <div class="tl-marker"></div>
+                <div class="tl-body">
+                  <div class="tl-date">٢٠٢١ — ٢٠٢٦</div>
+                  <h4>ممرض وحدة العناية المركزة</h4>
+                  <p>العمل في قسم العناية المركزة بمستشفى متخصص مع متابعة الحالات الحرجة وتطبيق البروتوكولات الطبية.</p>
+                  <div class="tl-tags">
+                    <span>عناية مركزة</span>
+                    <span>حالات حرجة</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="tl-item">
+                <div class="tl-marker"></div>
+                <div class="tl-body">
+                  <div class="tl-date">٢٠١٩ — ٢٠٢١</div>
+                  <h4>ممرض أقسام الباطنة</h4>
+                  <p>متابعة المرضى في أقسام الباطنة وتنفيذ العلاجات الطبية وتقديم الرعاية اليومية الشاملة.</p>
+                  <div class="tl-tags">
+                    <span>باطنة</span>
+                    <span>رعاية يومية</span>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          <div class="cv-metrics reveal-up" data-delay="300">
+            <div class="metric-card">
+              <i class="fas fa-users"></i>
+              <strong data-count="500">0</strong>
+              <span>مريض تمت خدمته</span>
+            </div>
+            <div class="metric-card">
+              <i class="fas fa-calendar-check"></i>
+              <strong data-count="1200">0</strong>
+              <span>زيارة منزلية</span>
+            </div>
+            <div class="metric-card">
+              <i class="fas fa-award"></i>
+              <strong data-count="4">0</strong>
+              <span>شهادات معتمدة</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ CONTACT ═══════════ -->
+  <section id="contact" class="contact">
+    <div class="contact-bg-word">CARE</div>
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-eyebrow"><i class="fas fa-address-card"></i> تواصل معنا</span>
+        <h2 class="section-title">تواصل مع محمد</h2>
+        <p class="section-sub">متاح للرد على استفساراتك وتقديم الخدمة المناسبة لك</p>
+      </div>
+
+      <div class="contact-grid">
+        <a href="tel:+201274789911" class="contact-card reveal-up" data-delay="0">
+          <div class="contact-icon-wrap phone-clr">
+            <i class="fas fa-phone-alt"></i>
+          </div>
+          <div class="contact-info">
+            <strong>اتصل مباشرة</strong>
+            <span dir="ltr">+20 12 74789911</span>
+          </div>
+          <i class="fas fa-arrow-left contact-arrow"></i>
+        </a>
+
+        <a href="https://wa.me/201274789911" target="_blank" class="contact-card reveal-up" data-delay="80">
+          <div class="contact-icon-wrap wa-clr">
+            <i class="fab fa-whatsapp"></i>
+          </div>
+          <div class="contact-info">
+            <strong>واتساب</strong>
+            <span>تواصل سريع عبر واتساب</span>
+          </div>
+          <i class="fas fa-arrow-left contact-arrow"></i>
+        </a>
+
+        <a href="https://www.instagram.com/mohamedhussien_offical" target="_blank" class="contact-card reveal-up" data-delay="160">
+          <div class="contact-icon-wrap insta-clr">
+            <i class="fab fa-instagram"></i>
+          </div>
+          <div class="contact-info">
+            <strong>إنستغرام</strong>
+            <span>mohamedhussien_offical</span>
+          </div>
+          <i class="fas fa-arrow-left contact-arrow"></i>
+        </a>
+
+        <a href="https://www.facebook.com/share/1DwFJPQ6D2/" target="_blank" class="contact-card reveal-up" data-delay="240">
+          <div class="contact-icon-wrap fb-clr">
+            <i class="fab fa-facebook-f"></i>
+          </div>
+          <div class="contact-info">
+            <strong>فيسبوك</strong>
+            <span>تابعني على فيسبوك</span>
+          </div>
+          <i class="fas fa-arrow-left contact-arrow"></i>
+        </a>
+
+        <a href="https://www.tiktok.com/@mohamad.hussein.official" target="_blank" class="contact-card reveal-up" data-delay="320">
+          <div class="contact-icon-wrap tt-clr">
+            <i class="fab fa-tiktok"></i>
+          </div>
+          <div class="contact-info">
+            <strong>تيك توك</strong>
+            <span>mohamad.hussein.official</span>
+          </div>
+          <i class="fas fa-arrow-left contact-arrow"></i>
+        </a>
+
+        <div class="contact-cta-card reveal-up" data-delay="400">
+          <i class="fas fa-calendar-star"></i>
+          <p>هل تحتاج خدمة تمريضية الآن؟</p>
+          <button onclick="openBooking('')">احجز موعدك</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ FOOTER ═══════════ -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <div class="brand-icon"><i class="fas fa-stethoscope"></i></div>
+          <div>
+            <strong>محمد حسين النجار</strong>
+            <span>ممرض محترف</span>
+          </div>
+        </div>
+        <p>رعاية صحية منزلية بأعلى معايير الجودة والاحترافية. صحتك أمانتنا.</p>
+      </div>
+      <div class="footer-links">
+        <h5>روابط سريعة</h5>
+        <ul>
+          <li><a href="#hero">الرئيسية</a></li>
+          <li><a href="#services">الخدمات</a></li>
+          <li><a href="#gallery">الصور</a></li>
+          <li><a href="#cv">السيرة الذاتية</a></li>
+          <li><a href="#contact">تواصل معنا</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h5>تواصل معنا</h5>
+        <a href="tel:+201274789911" dir="ltr"><i class="fas fa-phone-alt"></i> +20 12 74789911</a>
+        <a href="https://wa.me/201274789911" target="_blank"><i class="fab fa-whatsapp"></i> واتساب</a>
+        <div class="footer-socials">
+          <a href="https://www.instagram.com/mohamedhussien_offical" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="https://www.facebook.com/share/1DwFJPQ6D2/" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://www.tiktok.com/@mohamad.hussein.official" target="_blank" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>جميع الحقوق محفوظة &copy; 2026 محمد حسين النجار</p>
+      <button id="backToTop" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="العودة للأعلى">
+        <i class="fas fa-arrow-up"></i>
+      </button>
+    </div>
+  </footer>
+
+  <!-- ═══════════ BOOKING MODAL ═══════════ -->
+  <div class="modal-overlay" id="bookingModal">
+    <div class="modal-box" id="modalBox">
+      <button class="modal-close-btn" onclick="closeBooking()"><i class="fas fa-xmark"></i></button>
+
+      <!-- Form View -->
+      <div id="modalForm">
+        <div class="modal-header">
+          <div class="modal-icon"><i class="fas fa-calendar-check"></i></div>
+          <h3>احجز موعدك</h3>
+          <p>أدخل بياناتك وسيتم التواصل معك في أقرب وقت</p>
+        </div>
+        <div class="modal-body">
+          <div class="form-field">
+            <label for="bookName"><i class="fas fa-user"></i> الاسم الكامل</label>
+            <input type="text" id="bookName" placeholder="أدخل اسمك الكامل" autocomplete="name" />
+            <span class="field-error" id="nameErr">هذا الحقل مطلوب</span>
+          </div>
+          <div class="form-field">
+            <label for="bookPhone"><i class="fas fa-phone"></i> رقم الهاتف</label>
+            <input type="tel" id="bookPhone" placeholder="01xxxxxxxxx" dir="ltr" autocomplete="tel" />
+            <span class="field-error" id="phoneErr">أدخل رقم هاتف صحيح</span>
+          </div>
+          <div class="form-field">
+            <label for="bookService"><i class="fas fa-briefcase-medical"></i> الخدمة المطلوبة</label>
+            <select id="bookService">
+              <option value="">اختر الخدمة</option>
+              <option value="رعاية منزلية للمرضى">رعاية منزلية للمرضى — ٤٥٠ جنيه</option>
+              <option value="متابعة الحالات المزمنة">متابعة الحالات المزمنة — ٣٠٠ جنيه</option>
+              <option value="قياس ضغط وسكر">قياس ضغط وسكر — ٣٠٠ جنيه</option>
+              <option value="حقن وتركيب محاليل">حقن وتركيب محاليل — ٣٠٠ جنيه</option>
+              <option value="رعاية كبار السن">رعاية كبار السن — ٤٥٠ جنيه</option>
+              <option value="خدمات تمريض متقدمة">خدمات تمريض متقدمة — ٤٥٠ جنيه</option>
+            </select>
+            <span class="field-error" id="serviceErr">يرجى اختيار الخدمة</span>
+          </div>
+          <div class="form-field">
+            <label for="bookNote"><i class="fas fa-comment-medical"></i> ملاحظات إضافية</label>
+            <textarea id="bookNote" placeholder="أي تفاصيل إضافية تريد إضافتها..." rows="3"></textarea>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button class="btn-submit" onclick="submitBooking()">
+            <span>تأكيد الحجز</span>
+            <i class="fas fa-paper-plane"></i>
+          </button>
+          <button class="btn-cancel-modal" onclick="closeBooking()">إلغاء</button>
+        </div>
+      </div>
+
+      <!-- Success View -->
+      <div id="modalSuccess" class="modal-success hidden">
+        <div class="success-anim">
+          <div class="success-circle">
+            <i class="fas fa-check"></i>
+          </div>
+          <div class="success-rings">
+            <span></span><span></span><span></span>
+          </div>
+        </div>
+        <h3>تم استلام طلبك</h3>
+        <p>تم استلام طلبك وسيتم التواصل معك قريباً</p>
+        <div class="booked-service" id="bookedServiceDisplay"></div>
+        <button class="btn-success-close" onclick="closeBooking()">حسناً، شكراً</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════ WA FLOATING ═══════════ -->
+  <a href="https://wa.me/201274789911" target="_blank" class="wa-float" aria-label="واتساب">
+    <i class="fab fa-whatsapp"></i>
+    <div class="wa-pulse"></div>
+    <span class="wa-label">تواصل عبر واتساب</span>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
